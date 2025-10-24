@@ -50,7 +50,7 @@ class IntegerToStringConverter(ConverterLike[int, str]):
             return None if self.__pass_none else 0
 
 
-class FloatToStringConverter(ConverterLike[float, str]):
+class FloatToStringConverter():
     """ Convert between float value and formatted string. """
 
     def __init__(self, format: typing.Optional[str] = None, pass_none: bool = False, fuzzy: bool = True) -> None:
